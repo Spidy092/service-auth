@@ -1,0 +1,25 @@
+{
+  "name": "service-auth",
+  "version": "1.0.0",
+  "description": "Keycloak Client Credentials service-to-service authentication library",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "jest --verbose --detectOpenHandles"
+  },
+  "keywords": [
+    "keycloak",
+    "client-credentials",
+    "service-auth",
+    "jwt",
+    "microservice"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "jsonwebtoken": "^9.0.2",
+    "jwks-rsa": "^3.2.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
